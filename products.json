@@ -1,0 +1,138 @@
+{
+  "data": [
+    {
+      "id": 2,
+      "documentId": "d6xamjwnlxg41kmxf8vysncm",
+      "createdAt": "2025-08-27T05:05:36.388Z",
+      "updatedAt": "2025-08-27T05:05:36.388Z",
+      "publishedAt": "2025-08-27T05:09:38.707Z",
+      "title": "iphone",
+      "price": 1200,
+      "product_image": [
+        {
+          "id": 1,
+          "documentId": "yp7r21exu09057r5sspkpcc5",
+          "name": "download.jpeg",
+          "alternativeText": null,
+          "caption": null,
+          "width": 225,
+          "height": 225,
+          "formats": {
+            "thumbnail": {
+              "name": "thumbnail_download.jpeg",
+              "hash": "thumbnail_download_75ee1f452a",
+              "ext": ".jpeg",
+              "mime": "image/jpeg",
+              "path": null,
+              "width": 156,
+              "height": 156,
+              "size": 3.23,
+              "sizeInBytes": 3234,
+              "url": "/uploads/thumbnail_download_75ee1f452a.jpeg"
+            }
+          },
+          "hash": "download_75ee1f452a",
+          "ext": ".jpeg",
+          "mime": "image/jpeg",
+          "size": 5.18,
+          "url": "/uploads/download_75ee1f452a.jpeg",
+          "previewUrl": null,
+          "provider": "local",
+          "provider_metadata": null,
+          "createdAt": "2025-08-27T05:05:17.377Z",
+          "updatedAt": "2025-08-27T05:12:47.170Z",
+          "publishedAt": "2025-08-27T05:05:17.378Z"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "documentId": "nn5ex97vyoo041zkgq1odnaw",
+      "createdAt": "2025-08-27T05:20:22.226Z",
+      "updatedAt": "2025-08-27T05:20:22.226Z",
+      "publishedAt": "2025-08-27T05:20:22.233Z",
+      "title": "Macbook",
+      "price": 3000,
+      "product_image": [
+        {
+          "id": 2,
+          "documentId": "dllgeb2p5bkja9k7u3xul40t",
+          "name": "ismail",
+          "alternativeText": null,
+          "caption": null,
+          "width": 1024,
+          "height": 1536,
+          "formats": {
+            "thumbnail": {
+              "name": "thumbnail_ChatGPT Image Aug 14, 2025, 05_14_44 PM.png",
+              "hash": "thumbnail_Chat_GPT_Image_Aug_14_2025_05_14_44_PM_14c1e08491",
+              "ext": ".png",
+              "mime": "image/png",
+              "path": null,
+              "width": 104,
+              "height": 156,
+              "size": 41.31,
+              "sizeInBytes": 41307,
+              "url": "/uploads/thumbnail_Chat_GPT_Image_Aug_14_2025_05_14_44_PM_14c1e08491.png"
+            },
+            "small": {
+              "name": "small_ChatGPT Image Aug 14, 2025, 05_14_44 PM.png",
+              "hash": "small_Chat_GPT_Image_Aug_14_2025_05_14_44_PM_14c1e08491",
+              "ext": ".png",
+              "mime": "image/png",
+              "path": null,
+              "width": 333,
+              "height": 500,
+              "size": 340.03,
+              "sizeInBytes": 340027,
+              "url": "/uploads/small_Chat_GPT_Image_Aug_14_2025_05_14_44_PM_14c1e08491.png"
+            },
+            "medium": {
+              "name": "medium_ChatGPT Image Aug 14, 2025, 05_14_44 PM.png",
+              "hash": "medium_Chat_GPT_Image_Aug_14_2025_05_14_44_PM_14c1e08491",
+              "ext": ".png",
+              "mime": "image/png",
+              "path": null,
+              "width": 500,
+              "height": 750,
+              "size": 742.07,
+              "sizeInBytes": 742066,
+              "url": "/uploads/medium_Chat_GPT_Image_Aug_14_2025_05_14_44_PM_14c1e08491.png"
+            },
+            "large": {
+              "name": "large_ChatGPT Image Aug 14, 2025, 05_14_44 PM.png",
+              "hash": "large_Chat_GPT_Image_Aug_14_2025_05_14_44_PM_14c1e08491",
+              "ext": ".png",
+              "mime": "image/png",
+              "path": null,
+              "width": 667,
+              "height": 1000,
+              "size": 1310.8,
+              "sizeInBytes": 1310803,
+              "url": "/uploads/large_Chat_GPT_Image_Aug_14_2025_05_14_44_PM_14c1e08491.png"
+            }
+          },
+          "hash": "Chat_GPT_Image_Aug_14_2025_05_14_44_PM_14c1e08491",
+          "ext": ".png",
+          "mime": "image/png",
+          "size": 738.55,
+          "url": "/uploads/Chat_GPT_Image_Aug_14_2025_05_14_44_PM_14c1e08491.png",
+          "previewUrl": null,
+          "provider": "local",
+          "provider_metadata": null,
+          "createdAt": "2025-08-27T05:20:16.582Z",
+          "updatedAt": "2025-08-27T06:47:02.021Z",
+          "publishedAt": "2025-08-27T05:20:16.582Z"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "pagination": {
+      "page": 1,
+      "pageSize": 25,
+      "pageCount": 1,
+      "total": 2
+    }
+  }
+}
