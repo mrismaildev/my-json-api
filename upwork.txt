@@ -1,0 +1,46 @@
+Front-End Developer | HTML5 | Tailwind CSS | Bootstrap | jQuery | JavaScript
+
+
+"HTML, CSS, JavaScript — my kind of daily workout 💪 (no gym membership required)."
+
+
+Hello! My name is Ismail
+I am a front-end developer with 8 months of hands-on experience. I create responsive, user-friendly, and visually appealing websites using HTML, CSS, JavaScript, Tailwind CSS, and Bootstrap.
+I turn any design into a clean, interactive web page — that works beautifully on all devices.
+
+💻 Whether you want a custom landing page, a modern portfolio site, or a UI upgrade for your current website — I can help you bring your ideas to life with clean code and efficient performance.
+
+
+
+
+💡 I know what problems clients commonly face:
+
+“My website looks old and boring.”
+“It doesn’t work well on mobile or small screens.”
+“I want a clean, fast, and interactive site.”
+“I don’t have time to figure it all out.”
+
+
+
+
+The good news is — you don’t have to go anywhere else.
+I’m here to solve your problems quickly and accurately.
+I use clean code, modern UI components, and just enough interaction — so that your website stands out (but doesn’t break 😉).
+
+
+🧰 Technologies I work with:
+
+HTML5, CSS3, JavaScript (ES6+)
+
+Tailwind CSS and DaisyUI (for fast and beautiful UI design)
+
+jQuery plugins (for sliders, modals, form effects, etc.)
+
+Git and GitHub (for version Control)
+
+
+
+
+If you're a startup, small business, or agency — looking for someone who can get the job done without a hassle, I'm here.
+
+⚡ Fast work delivery, clear communication, and user-friendly results — let's work together!
